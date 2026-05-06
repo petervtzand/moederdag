@@ -1,9 +1,9 @@
 // Thin wrapper around Tone.js.
-// Plays named one-shot sounds and loops a background track.
-// Call MD.audio.play('thud') etc. from any stage.
+// Plays named one-shot sounds and a looping background track.
 (function() {
   let muted = false;
-  let currentLoop = null;
+  let bgLoop = null;
+  let bgStarted = false;
 
   // One-shot synth sound definitions
   const sounds = {
@@ -35,15 +35,68 @@
     },
   };
 
+  function _startBgMusic() {
+    if (bgStarted) return;
+    bgStarted = true;
+
+    // Warm, upbeat chiptune loop — major key, bouncy feel
+    const melody = new Tone.Synth({
+      oscillator: { type: 'square' },
+      envelope: { attack: 0.01, decay: 0.1, sustain: 0.3, release: 0.1 },
+      volume: -18,
+    }).toDestination();
+
+    const bass = new Tone.Synth({
+      oscillator: { type: 'triangle' },
+      envelope: { attack: 0.01, decay: 0.2, sustain: 0.1, release: 0.1 },
+      volume: -22,
+    }).toDestination();
+
+    // Cheerful melody in C major
+    const melodyNotes = [
+      'E5','G5','A5','G5', 'E5','D5','C5','D5',
+      'E5','E5','D5','D5', 'C5','G4','C5','E5',
+      'G5','A5','G5','E5', 'D5','F5','E5','D5',
+      'C5','E5','G5','C6', 'B4','G4','E4','C4',
+    ];
+    const bassNotes = [
+      'C3','C3','G3','G3', 'A3','A3','F3','F3',
+      'C3','C3','G3','G3', 'F3','F3','C3','C3',
+      'G3','G3','C4','C4', 'F3','F3','G3','G3',
+      'C3','E3','G3','C4', 'G3','G3','C3','C3',
+    ];
+
+    let step = 0;
+    Tone.Transport.bpm.value = 128;
+
+    bgLoop = new Tone.Sequence((time) => {
+      if (muted) return;
+      melody.triggerAttackRelease(melodyNotes[step % melodyNotes.length], '8n', time);
+      if (step % 2 === 0) {
+        bass.triggerAttackRelease(bassNotes[Math.floor(step / 2) % bassNotes.length], '4n', time);
+      }
+      step++;
+    }, [...Array(melodyNotes.length).keys()], '8n');
+
+    bgLoop.start(0);
+    Tone.Transport.start();
+  }
+
   window.MD.audio = {
-    // Play a named one-shot sound
     play(name) {
       if (muted) return;
-      Tone.start();  // required by browser autoplay policy
-      if (sounds[name]) sounds[name]();
+      Tone.start().then(() => {
+        _startBgMusic();
+        if (sounds[name]) sounds[name]();
+      });
     },
 
-    // Toggle mute on/off, returns new muted state
+    // Call this on first user gesture to kick off background music
+    startBgMusic() {
+      if (muted) return;
+      Tone.start().then(() => _startBgMusic());
+    },
+
     toggleMute() {
       muted = !muted;
       Tone.getDestination().mute = muted;

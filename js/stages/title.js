@@ -76,8 +76,14 @@ class TitleScene extends Phaser.Scene {
 
     // --- Start on any key or click (delay prevents accidental trigger on load) ---
     this.time.delayedCall(800, () => {
-      this.input.keyboard.on('keydown', () => this._start());
-      this.input.on('pointerdown', () => this._start());
+      this.input.keyboard.on('keydown', () => {
+        window.MD.audio.startBgMusic();
+        this._start();
+      });
+      this.input.on('pointerdown', () => {
+        window.MD.audio.startBgMusic();
+        this._start();
+      });
     });
 
     // --- Chiptune title loop (disabled during dev) ---
