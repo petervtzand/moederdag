@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Sara — Een dag met mama</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <!-- Phaser 3 -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <!-- Tone.js for audio -->
+  <script src="https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js"></script>
+
+  <!-- Core -->
+  <script src="js/config.js"></script>
+
+  <!-- Systems -->
+  <script src="js/systems/StatTracker.js"></script>
+  <script src="js/systems/AudioManager.js"></script>
+  <script src="js/systems/InputManager.js"></script>
+  <script src="js/systems/DayClock.js"></script>
+  <script src="js/systems/DevMenu.js"></script>
+  <script src="js/systems/AssetLoader.js"></script>
+
+  <!-- UI components -->
+  <script src="js/ui/ComicTextBox.js"></script>
+  <script src="js/ui/StageIntro.js"></script>
+
+  <!-- Data -->
+  <script src="js/data/dialog.js"></script>
+  <script src="js/data/stages.js"></script>
+
+  <!-- Engines -->
+  <script src="js/engines/BalanceEngine.js"></script>
+  <script src="js/engines/SideScrollerEngine.js"></script>
+  <script src="js/engines/JuggleEngine.js"></script>
+  <script src="js/engines/FillBarEngine.js"></script>
+
+  <!-- Stages (loaded last — they reference engines + data) -->
+  <script src="js/stages/title.js"></script>
+  <script src="js/stages/s0630_bed.js"></script>
+  <script src="js/stages/s0700_porridge.js"></script>
+  <script src="js/stages/s0745_dressing.js"></script>
+  <script src="js/stages/s0810_cycling.js"></script>
+  <script src="js/stages/s0830_driving.js"></script>
+  <script src="js/stages/s0900_emails.js"></script>
+  <script src="js/stages/s1600_driving_back.js"></script>
+  <script src="js/stages/s1630_magazines.js"></script>
+  <script src="js/stages/s1700_groceries.js"></script>
+  <script src="js/stages/s1800_dinner.js"></script>
+  <script src="js/stages/s1830_bedtime.js"></script>
+  <script src="js/stages/s1930_workout.js"></script>
+  <script src="js/stages/s2100_slimste_mens.js"></script>
+  <script src="js/stages/stats.js"></script>
+  <script src="js/stages/prize_reveal.js"></script>
+
+  <!-- Boot -->
+  <script src="js/main.js"></script>
+</body>
+</html>
