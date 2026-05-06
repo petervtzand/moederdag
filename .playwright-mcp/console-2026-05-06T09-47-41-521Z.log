@@ -1,9 +1,0 @@
-[     171ms] [LOG] %c * Tone.js v14.7.77 *  background: #000; color: #fff @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:20
-[     174ms] [WARNING] The ScriptProcessorNode is deprecated. Use AudioWorkletNode instead. (https://bit.ly/audio-worklet) @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     174ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     193ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     193ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     200ms] [LOG] %c %c %c %c %c Phaser v3.80.1 (WebGL | Web Audio) %c https://phaser.io background: #ff0000 background: #ffff00 background: #00ff00 background: #00ffff color: #ffffff; background: #000000 background: transparent @ https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js:0
-[    9703ms] [WARNING] The AudioContext is "suspended". Invoke Tone.start() from a user action to start the audio. @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[    9703ms] [WARNING] The AudioContext is "suspended". Invoke Tone.start() from a user action to start the audio. @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[    9817ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://localhost:8080/favicon.ico:0

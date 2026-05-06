@@ -1,8 +1,0 @@
-[     136ms] [LOG] %c * Tone.js v14.7.77 *  background: #000; color: #fff @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:20
-[     137ms] [WARNING] The ScriptProcessorNode is deprecated. Use AudioWorkletNode instead. (https://bit.ly/audio-worklet) @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     137ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     154ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     154ms] [WARNING] The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio @ https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js:0
-[     186ms] Identifier 'ui' has already been declared
-[     186ms] ReferenceError: PorridgeScene is not defined
-    at http://localhost:8080/js/main.js:53:5
