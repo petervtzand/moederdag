@@ -50,9 +50,8 @@ class GroceriesScene extends Phaser.Scene {
         progress: 0, goal: 100, done: false,
         warnings: [
           'De sojamelk is op',
-          'Madelief pakt chocolademelk!',
-          'Sojamelk valt om!',
-          'Niet de gewone melk!',
+          'Toon en madelief rennen de andere kant op',
+          'Madelief en toon gooien pakken sojamelk op andere mensen!',
         ],
       },
       {
@@ -60,7 +59,6 @@ class GroceriesScene extends Phaser.Scene {
         progress: 0, goal: 100, done: false,
         warnings: [
           'Madelief rent weg!',
-          'Madelief bij de snoep!',
           'Madelief wil naar de spelletjesmachine!',
           'Madelief is weg!',
         ],
@@ -83,7 +81,6 @@ class GroceriesScene extends Phaser.Scene {
           'Ik wil niet in het karretje!',
           'Waarom duurt het zo lang?',
           'Mag ik een koekje?',
-          'IK RIJ!',
         ]
       },
       {
@@ -92,7 +89,6 @@ class GroceriesScene extends Phaser.Scene {
           'Ik wil eruit!',
           'Mama kijk!',
           'Honger!',
-          'Dat wil ik ook!',
         ]
       },
       {

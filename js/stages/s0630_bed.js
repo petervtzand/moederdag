@@ -10,9 +10,9 @@ class BedScene extends Phaser.Scene {
     window.MD.input.init(this);
     window.MD.clock.create(this);
     window.MD.clock.setTime('06:30');
-    this._engine   = null;
+    this._engine = null;
     this._madelief = null;
-    this._toon     = null;
+    this._toon = null;
 
     this._buildBedroom();
   }
@@ -29,16 +29,16 @@ class BedScene extends Phaser.Scene {
     this.add.image(WIDTH / 2, HEIGHT / 2, 'bg-bedroom')
       .setDisplaySize(WIDTH, HEIGHT).setDepth(0);
 
-    const bedY     = HEIGHT * 0.26;
-    const bedLeft  = WIDTH  * 0.20;
-    const bedRight = WIDTH  * 0.82;
-    this._bedY     = bedY;
-    this._bedLeft  = bedLeft;
+    const bedY = HEIGHT * 0.26;
+    const bedLeft = WIDTH * 0.20;
+    const bedRight = WIDTH * 0.82;
+    this._bedY = bedY;
+    this._bedLeft = bedLeft;
     this._bedRight = bedRight;
 
     // Sara and Peter sleeping
-    this._sara  = this._makeHead('sara-head',  WIDTH / 2 - 40, bedY, 160, 4);
-    this._peter = this._makeHead('peter-head', bedLeft + 80,   bedY, 150, 4);
+    this._sara = this._makeHead('sara-head', WIDTH / 2 - 40, bedY, 160, 4);
+    this._peter = this._makeHead('peter-head', bedLeft + 80, bedY, 150, 4);
 
     // Key hint — hidden until engine starts
     this._keyHint = this.add.text(WIDTH / 2, HEIGHT - 28, '← gebruik pijltjestoetsen →', {
@@ -94,7 +94,7 @@ class BedScene extends Phaser.Scene {
   _showToonDialog() {
     if (!this._engine?._running) return;
     const box = new ComicTextBox(this, 'toon',
-      'Mama ik ben ook wakker, ik wil ook naast je!',
+      'Mama, ook wakker, ook naast je!',
       { x: window.MD.WIDTH * 0.45, y: window.MD.HEIGHT - 130, side: 'right', depth: 20 }
     );
     this.time.delayedCall(2000, () => {
@@ -133,29 +133,29 @@ class BedScene extends Phaser.Scene {
 
   _startEngine() {
     const { WIDTH, HEIGHT } = window.MD;
-    const bedLeft  = this._bedLeft;
+    const bedLeft = this._bedLeft;
     const bedRight = this._bedRight;
-    const bedY     = this._bedY;
-    const range    = (bedRight - bedLeft) * 0.42;
-    const centreX  = (bedLeft + bedRight) / 2 - 40;
+    const bedY = this._bedY;
+    const range = (bedRight - bedLeft) * 0.42;
+    const centreX = (bedLeft + bedRight) / 2 - 40;
 
     this._engine = new BalanceEngine(this, {
-      stageId:   's0630-bed',
-      duration:  10,
-      bgKey:     null,  bgColor: null,   // bg already drawn
-      playerKey: null,  anchorLeft: null, // characters already drawn
+      stageId: 's0630-bed',
+      duration: 10,
+      bgKey: null, bgColor: null,   // bg already drawn
+      playerKey: null, anchorLeft: null, // characters already drawn
       playerX: centreX, playerY: bedY,
-      playerSize: 160,  playerRange: range,
+      playerSize: 160, playerRange: range,
       sabotageEvents: [],
       loseText: 'Je bent uit bed getrapt, probeer het opnieuw!',
       retryWeaken: 0.12,
-      onWin:  (scene) => this._onWin(scene),
+      onWin: (scene) => this._onWin(scene),
       onLose: (scene) => this._onLose(scene),
     });
 
     // Override _lose so it never calls _build() (which shows a pink placeholder)
     const bedScene = this;
-    this._engine._lose = function() {
+    this._engine._lose = function () {
       if (!this._running) return;
       this._running = false;
       window.MD.stats.bump('bedFalls');
@@ -163,10 +163,10 @@ class BedScene extends Phaser.Scene {
       const { WIDTH, HEIGHT } = window.MD;
       const toast = bedScene.add.text(WIDTH / 2, HEIGHT / 2,
         'Je bent uit bed getrapt, probeer het opnieuw!', {
-          fontFamily: "'Press Start 2P'", fontSize: '16px', fill: '#ff4444',
-          stroke: '#000', strokeThickness: 4, backgroundColor: '#000000cc',
-          padding: { x: 16, y: 10 },
-        }).setOrigin(0.5).setDepth(50);
+        fontFamily: "'Press Start 2P'", fontSize: '16px', fill: '#ff4444',
+        stroke: '#000', strokeThickness: 4, backgroundColor: '#000000cc',
+        padding: { x: 16, y: 10 },
+      }).setOrigin(0.5).setDepth(50);
       // Show toast for 1.5s, then fade out and restart
       bedScene.time.delayedCall(1500, () => {
         if (toast.active) toast.destroy();
@@ -176,12 +176,12 @@ class BedScene extends Phaser.Scene {
 
     // Wire our Sara sprite into the engine as the player
     this._engine._playerSprite = this._sara;
-    this._engine._playerBaseX  = centreX;
-    this._engine._playerBaseY  = bedY;
-    this._engine._playerRange  = range;
-    this._engine._playerX      = 0;
-    this._engine._playerVel    = 0;
-    this._engine._cursors      = this.input.keyboard.createCursorKeys();
+    this._engine._playerBaseX = centreX;
+    this._engine._playerBaseY = bedY;
+    this._engine._playerRange = range;
+    this._engine._playerX = 0;
+    this._engine._playerVel = 0;
+    this._engine._cursors = this.input.keyboard.createCursorKeys();
 
     // Timer HUD
     const dur = 10;
@@ -193,9 +193,9 @@ class BedScene extends Phaser.Scene {
     this.add.rectangle(WIDTH / 2, 58, WIDTH - 80, 12, 0x333333).setDepth(30);
     const timerFill = this.add.rectangle(40, 58, WIDTH - 80, 12, 0x44ff88)
       .setOrigin(0, 0.5).setDepth(31);
-    this._engine._timerText    = timerText;
+    this._engine._timerText = timerText;
     this._engine._timerBarFill = timerFill;
-    this._engine._timerBarBg   = null;
+    this._engine._timerBarBg = null;
 
     this._engine._timer = this.time.addEvent({
       delay: 1000, repeat: dur - 1,
@@ -264,7 +264,7 @@ class BedScene extends Phaser.Scene {
 
   _makeHead(key, x, y, size, depth) {
     if (this.textures.exists(key)) {
-      const src    = this.textures.get(key).source[0];
+      const src = this.textures.get(key).source[0];
       const aspect = src.height / src.width;
       return this.add.image(x, y, key).setDisplaySize(size, size * aspect).setDepth(depth);
     }

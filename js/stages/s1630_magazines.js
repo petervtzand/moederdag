@@ -4,7 +4,7 @@ class MagazinesScene extends Phaser.Scene {
   create() {
     window.MD.currentStage = 's1630-magazines';
     window.MD.input.init(this);
-    window.MD.clock.create(this);
+    // FillBarEngine has its own clock — don't show the global DayClock
     window.MD.clock.setTime('16:30');
 
     new StageIntro(this, {

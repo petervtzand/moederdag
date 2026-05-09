@@ -19,26 +19,26 @@ window.MD.DIALOG = {
   ],
 
   's0700-porridge-intro': [
-    { character: 'madelief', line: 'Mama, ik wil sap maken. Ik wil GEEN appel. MAG ik banaan?', side: 'right' },
+    { character: 'madelief', line: 'Mama, ik wil sap maken.', side: 'right' },
     { character: 'toon', line: 'Ik wil de autolepel!', side: 'right' },
   ],
 
   's0700-porridge': [
     { character: 'madelief', line: 'Ik wil GEEN pap, ik wil yoghurt!' },
     { character: 'toon', line: 'Sap! Sap! SAP!' },
-    { character: 'sara', line: 'Eerst eten, dan praten.' },
-    { character: 'sara', line: 'Tweede kop koffie nodig.' },    // lose
+    { character: 'sara', line: 'Jongens geen filmpje aanzetten.' },
+    { character: 'sara', line: 'Aah alweer de zetgroep reinigen' },    // lose
   ],
 
   's0745-dressing-intro': [
-    { character: 'madelief', line: 'Welke jurk?', side: 'right' },
-    { character: 'toon', line: 'BLOOT!', side: 'right' },
+    { character: 'madelief', line: 'Ik wil niet naar school!! Die jurk is lelijk!', side: 'right' },
+    { character: 'toon', line: 'Moet niet aankleden!', side: 'right' },
   ],
 
   's1700-groceries-intro': [
     { character: 'toon', line: 'Banaaaaaan!', side: 'right' },
-    { character: 'sara', line: 'TOON.', side: 'left' },
-    { character: 'toon', line: 'Mm?', side: 'right' },
+    { character: 'sara', line: 'TOON??', side: 'left' },
+    { character: 'toon', line: 'Andarijn!!', side: 'right' },
   ],
 
   's1830-bedtime-intro': [
@@ -47,10 +47,10 @@ window.MD.DIALOG = {
   ],
 
   's0745-dressing': [
-    { character: 'madelief', line: 'NEE die rok kriebelt!' },
+    { character: 'madelief', line: 'NEE geen spijkerbroek!!' },
     { character: 'toon', line: 'KERSTTRUI, JUMPSOKKEN!!!' },
-    { character: 'sara', line: 'Madelief, alsjeblieft, het is kwart voor acht.' },
-    { character: 'sara', line: 'Madelief gaat in pyjama naar school.' }, // lose
+    { character: 'sara', line: 'Madelief, anders kan je niet op je eigen fiets' },
+    { character: 'sara', line: 'Anders ga je maar in je pyjama naar school.' }, // lose
   ],
 
   's0810-cycling-intro': [
@@ -62,13 +62,13 @@ window.MD.DIALOG = {
 
   's0810-cycling': [
     { character: 'madelief', line: 'Mama kijk, geen handen!' },
-    { character: 'sara', line: 'Madelief! HANDEN!' },
+    { character: 'sara', line: 'Madelief! niet op d e stoep!' },
     { character: 'toon', line: 'Doei mama!' },                  // at daycare
-    { character: 'sara', line: 'Te laat! Juf kijkt boos.' },    // lose
+    { character: 'sara', line: 'Te laat! Jurrien is nu boos.' },    // lose
   ],
 
   's0830-driving-intro': [
-    { character: 'sara', line: '…stilte.', side: 'left' },
+    { character: 'sara', line: '…eindelijk stilte.', side: 'left' },
     { character: 'sara', line: 'Heerlijk.', side: 'left' },
   ],
 
@@ -77,14 +77,14 @@ window.MD.DIALOG = {
   ],
 
   's0830-driving': [
-    { character: 'sara', line: 'Waarom rijdt iedereen op de linkerbaan.' },
-    { character: 'sara', line: 'File op de A9.' },                  // lose
-    { character: 'sara', line: 'Eindelijk.' },                      // win
+    { character: 'sara', line: 'Waarom rijdt iedereen op de middelste baan.' },
+    { character: 'sara', line: 'O nee, file op de A9.' },                  // lose
+    { character: 'sara', line: 'Eindelijk, ik ben er.' },                      // win
   ],
 
   's0900-emails-intro': [
     { character: 'sara', line: 'Inbox: 47 ongelezen.', side: 'left' },
-    { character: 'sara', line: 'Ik ga er meteen mee beginnen.', side: 'left' },
+    { character: 'sara', line: 'Ik ga er meteen aan beginnen.', side: 'left' },
   ],
 
   's0900-emails': [
@@ -97,7 +97,7 @@ window.MD.DIALOG = {
 
   's1600-driving-back': [
     { character: 'sara', line: 'Eindelijk naar huis.' },
-    { character: 'sara', line: 'Spitsfile bij Beverwijk.' },        // lose
+    { character: 'sara', line: 'Werkzaamheden bij Beverwijk.' },        // lose
   ],
 
   's1630-magazines-intro': [
@@ -112,23 +112,23 @@ window.MD.DIALOG = {
 
   's1700-groceries': [
     { character: 'toon', line: 'Banaaaaaan!' },
-    { character: 'madelief', line: 'Mama mag ik dit?' },
+    { character: 'madelief', line: 'Mama mag ik vlokken?' },
     { character: 'sara', line: 'Niet rennen!' },
     { character: 'sara', line: 'Toon zit in het schap met de chips.' }, // lose
   ],
 
   's1800-dinner-intro': [
-    { character: 'oma', line: 'Ik kom even gezellig eten! Ik heb ook soep meegenomen!', side: 'left' },
+    { character: 'oma', line: 'Ik kom even gezellig eten!!!', side: 'left' },
     { character: 'madelief', line: 'OMA!', side: 'right' },
     { character: 'sara', line: 'aaah wat een herrie', side: 'left' },
   ],
 
   's1800-dinner': [
-    { character: 'oma', line: 'Ik kom even gezellig eten!' },  // intro
+    { character: 'oma', line: 'Zo wat eten we?' },  // intro
     { character: 'madelief', line: 'IK zit naast mama!' },
     { character: 'toon', line: 'NEE IK!' },
     { character: 'oma', line: 'WAT ZEI JE LIEVERD?' },        // sabotage
-    { character: 'oma', line: 'Nog een schepje? Je ziet zo mager!' }, // second helping
+    { character: 'oma', line: 'Lekker hoor, wat zit er door?' }, // second helping
     { character: 'sara', line: 'Ik wil gewoon… eten.' },
     { character: 'sara', line: 'Lekker gegeten.' },             // win
     { character: 'oma', line: 'WAT ZEI JE?' },                // win response
@@ -137,7 +137,7 @@ window.MD.DIALOG = {
 
   's1830-bedtime': [
     { character: 'madelief', line: 'Maaaaama één verhaaltje nog!' },
-    { character: 'toon', line: 'WATER!' },
+    { character: 'toon', line: 'Wil niet slapen!' },
     { character: 'sara', line: 'Ze slapen niet.' },             // lose
   ],
 

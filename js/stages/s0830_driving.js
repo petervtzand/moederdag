@@ -28,6 +28,7 @@ class DrivingScene extends Phaser.Scene {
     this._engine = new SideScrollerEngine(this, {
       stageId: 's0830-driving',
       duration: 25,
+      fillSpeed: 1.45,
       bgColor: 0x87ceeb,
       bgColor2: 0x557733,
       bgKey: 'bg-highway',
@@ -83,11 +84,11 @@ class DrivingScene extends Phaser.Scene {
     this.time.delayedCall(50, () => {
       if (!sp?.active || this._saraHead?.active) return;
       const cur = this._engine._playerCurrentY ?? sp.y;
-      const hx  = sp.x + sp.displayWidth * 0.05;
-      const hy  = cur - sp.displayHeight * 0.15;
+      const hx = sp.x + sp.displayWidth * 0.05;
+      const hy = cur - sp.displayHeight * 0.15;
 
       if (this.textures.exists('sara-head')) {
-        const src    = this.textures.get('sara-head').source[0];
+        const src = this.textures.get('sara-head').source[0];
         const aspect = src.height / src.width;
         this._saraHead = this.add.image(hx, hy, 'sara-head')
           .setDisplaySize(50, 50 * aspect).setDepth(6);
@@ -102,8 +103,7 @@ class DrivingScene extends Phaser.Scene {
     this._chatterLines = [
       'Eindelijk even een momentje voor mezelf.',
       'Leuk hoor kinderen, maar even rust is ook fijn.',
-      'Wat zullen we eten vanavond?',
-      'NIET op de middelste baan rijden!',
+      'Ooh wat is de auto vies. Waarom maakt Peter em nooit schoon?',
     ];
     this._chatterIdx = 0;
     this._runChatter();
@@ -125,7 +125,7 @@ class DrivingScene extends Phaser.Scene {
 
   _updateSaraHead() {
     if (!this._saraHead?.active || !this._engine?._playerSprite?.active) return;
-    const sp  = this._engine._playerSprite;
+    const sp = this._engine._playerSprite;
     const cur = this._engine._playerCurrentY ?? sp.y;
     this._saraHead.x = sp.x + sp.displayWidth * 0.05;
     this._saraHead.y = cur - sp.displayHeight * 0.15;

@@ -47,8 +47,6 @@ class PorridgeScene extends Phaser.Scene {
           'Pap brandt aan!',
           'Snij de appel!',
           'Sneller roeren!',
-          'Te dik!',
-          'Er zitten klontjes in!',
           'Het kookt over!',
         ],
       },
@@ -59,10 +57,8 @@ class PorridgeScene extends Phaser.Scene {
         warnings: [
           'Madelief morst!',
           'Madelief wil een grote beker!',
-          'Madelief wil niet die beker!',
           'Madelief gooit de beker om!',
           'Madelief wil zelf inschenken!',
-          'Niet genoeg sap!',
         ],
       },
       {
@@ -73,9 +69,7 @@ class PorridgeScene extends Phaser.Scene {
           'Lekbak legen!',
           'Zetgroep reinigen!',
           'Waterreservoir vullen!',
-          'Verkeerde capsule!',
-          'Machine blokkeert!',
-          'Te weinig water!',
+          'Onvoldoende bonen!',
         ],
       },
     ];
@@ -86,10 +80,8 @@ class PorridgeScene extends Phaser.Scene {
         character: 'madelief', lines: [
           'Ik wil sap maken!',
           'Ik wil roeren!',
-          'Ik hou niet van yoghurt!',
+          'Ik wil het doen!',
           'Ik wil er ook bij!',
-          'Mama, mag ik helpen?',
-          'Ik doe het zelf!',
         ]
       },
       {
@@ -98,8 +90,6 @@ class PorridgeScene extends Phaser.Scene {
           'Ik wil ook helpen!',
           'Ik kan er niet bij!',
           'Honger!',
-          'Ik wil ook roeren!',
-          'Mama!',
         ]
       },
       {
@@ -107,9 +97,6 @@ class PorridgeScene extends Phaser.Scene {
           'Zal ik voordoen hoe je een appel snijdt?',
           'Vergeet niet te roeren!',
           'Wil je feedback hebben?',
-          'Je doet het goed hoor.',
-          'Heb je koffie nodig?',
-          'Zal ik iets doen?',
         ]
       },
     ];

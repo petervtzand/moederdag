@@ -44,8 +44,6 @@ class DressingScene extends Phaser.Scene {
           'Ik wil niet die spijkerbroek aan!',
           'Die jurk is lelijk!',
           'Madelief verstopt zich!',
-          'Ik wil mijn eigen kleren kiezen!',
-          'Dit shirt kriebelt!',
         ],
       },
       {
@@ -56,8 +54,6 @@ class DressingScene extends Phaser.Scene {
           'Ik wil het lego shirt aan!',
           'Ik wil jump sokken aan!',
           'Ik wil de kersttrui aan!',
-          'Toon is bloot!',
-          'Toon trekt zijn broek uit!',
         ],
       },
       {
@@ -67,9 +63,6 @@ class DressingScene extends Phaser.Scene {
           'Toon doet zijn mond niet open!',
           'Beiden zijn weggerend!',
           'Tandenborstel is leeg!',
-          'Madelief spuugt overal!',
-          'Toon eet de tandpasta!',
-          'Verkeerde tandenborstel!',
         ],
       },
     ];
@@ -79,10 +72,7 @@ class DressingScene extends Phaser.Scene {
         character: 'peter', lines: [
           'Schiet op, we komen te laat!',
           'Zal ik het doen?',
-          'Je doet het niet goed.',
-          'Ik doe het wel even.',
           'Moeten ze niet al weg?',
-          'Twee minuten!',
         ]
       },
       {
@@ -91,8 +81,6 @@ class DressingScene extends Phaser.Scene {
           'Nee mama doen!',
           'Niet papa doen!',
           'Ik ben al klaar!',
-          'Mama!',
-          'BLOOT!',
         ]
       },
       {
@@ -100,9 +88,6 @@ class DressingScene extends Phaser.Scene {
           'Ik wil niet naar school!',
           'Ik heb al tandengepoetst, echt waar.',
           'Mama mag ik thuisblijven?',
-          'Mijn maag doet pijn.',
-          'Ik wil dit shirt niet aan!',
-          'Waarom moet ik altijd eerst?',
         ]
       },
       {

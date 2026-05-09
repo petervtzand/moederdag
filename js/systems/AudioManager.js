@@ -78,8 +78,21 @@
       step++;
     }, [...Array(melodyNotes.length).keys()], '8n');
 
+    bgLoop.loop = true;
     bgLoop.start(0);
     Tone.Transport.start();
+
+    // Watchdog — Web Audio context can be suspended by the browser after long inactivity.
+    // Check every 5s and resume if it's stopped.
+    setInterval(() => {
+      if (muted) return;
+      if (Tone.context.state === 'suspended') {
+        Tone.context.resume();
+      }
+      if (Tone.Transport.state !== 'started') {
+        Tone.Transport.start();
+      }
+    }, 5000);
   }
 
   window.MD.audio = {
